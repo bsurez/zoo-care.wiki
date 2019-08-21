@@ -5,9 +5,9 @@
 	- Miguel Hermida Cores
 
 # Technologies:
-			- Cpctelera
-			- WinApe
-			- Arkos
+	- Cpctelera
+	- WinApe
+	- Arkos
 
 This game is made for Amstrad CPC it can run using WinApe
 Our games in this competition can be found in:
