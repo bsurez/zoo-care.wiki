@@ -1,4 +1,4 @@
-# Game: The scape
+# Game: The escape
 
 # Devs:
 	- Brais Suarez Souto
@@ -13,6 +13,8 @@ This game is made for Amstrad CPC it can run using WinApe
 Our games in this competition can be found in:
 http://cpcretrodev.byterealms.com/juegos/
 
-# Story: Control a zoo guard that has to clean the cages of wild animals and run away!
+# Story: 
+Control a zoo guard that has to clean the cages of wild animals and run away!
 
-# Technical: Programed in C with a weight of 36k in 0 mode
+# Technical: 
+Programmed in C with a weight of 36k in 0 mode
